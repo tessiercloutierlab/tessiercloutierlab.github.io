@@ -7,6 +7,7 @@ The site is plain HTML, CSS and JavaScript. There is no build step: what is in t
 | Path | What it is |
 | --- | --- |
 | `index.html` | The home page (all sections) |
+| `fr/index.html` | The same page in French. The two files are kept in step by hand (see `UPDATING.md`) |
 | `css/site.css` | Styles. The colour palette is the cell-type palette of the images |
 | `js/site.js` | Plays the two animations only while they are on screen, with a pause button; keeps them still when the visitor's device asks for reduced motion |
 | `assets/img/`, `assets/video/` | Images and animations |
@@ -16,7 +17,7 @@ The site is plain HTML, CSS and JavaScript. There is no build step: what is in t
 
 ## Status
 
-Draft, published for preview. `index.html` carries `<meta name="robots" content="noindex">` so that search engines stay away. Remove that line at launch. The publication list comes from PubMed (first- and last-author papers of B. Tessier-Cloutier, retrieved 6 December 2026).
+Draft, published for preview. `index.html` and `fr/index.html` carry `<meta name="robots" content="noindex">` so that search engines stay away. Remove that line from both at launch. The publication list comes from PubMed (first- and last-author papers of B. Tessier-Cloutier, retrieved 6 December 2026).
 
 ## Images
 

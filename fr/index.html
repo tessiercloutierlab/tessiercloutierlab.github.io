@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratoire Tessier-Cloutier</title>
+<meta name="description" content="Le Laboratoire Tessier-Cloutier cartographie les tumeurs humaines une cellule à la fois pour comprendre comment elles naissent, comment elles se cachent et comment les traiter.">
+<!-- DRAFT: this line keeps search engines away until launch. Remove it when the site is ready. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFDF8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Laboratoire Tessier-Cloutier">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:description" content="Nous cartographions les tumeurs humaines une cellule à la fois.">
+<meta property="og:image" content="https://tessiercloutierlab.com/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carte d'une coupe tumorale où chaque cellule est dessinée dans la couleur de son type.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://tessiercloutierlab.com/">
+<link rel="alternate" hreflang="fr" href="https://tessiercloutierlab.com/fr/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="wrap site-header">
+  <a class="brand" href="#top">
+    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28"><rect x="0" y="0" width="13" height="13" rx="4" fill="#F5B841"/><rect x="15" y="0" width="13" height="13" rx="4" fill="#35D6D0"/><rect x="0" y="15" width="13" height="13" rx="4" fill="#A58BF0"/><rect x="15" y="15" width="13" height="13" rx="4" fill="#FF5D5D"/></svg>
+    Laboratoire Tessier-Cloutier
+  </a>
+  <nav class="nav" aria-label="Principale">
+    <a href="#research">Recherche</a>
+    <a href="#news">Nouvelles</a>
+    <a href="#people">Équipe</a>
+    <a href="#support">Soutien</a>
+    <a class="nav__contact" href="#contact">Contact</a>
+    <a class="nav__cta" href="#join">Se joindre à nous</a>
+  </nav>
+  <a class="lang" href="../" lang="en" hreflang="en" aria-label="English version">EN</a>
+</header>
+
+<main id="main">
+
+<!-- French page. It mirrors ../index.html: when you change one, change the other. -->
+<!-- HERO -->
+<div class="wrap wrap--wide" id="top">
+  <section class="hero" data-loop aria-labelledby="hero-h">
+    <video class="hero__video" muted loop playsinline preload="metadata" poster="../assets/img/hero-poster.webp" aria-hidden="true" tabindex="-1">
+      <source src="../assets/video/hero-drift-av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'>
+      <source src="../assets/video/hero-drift.mp4" type="video/mp4">
+    </video>
+    <button class="motion-toggle" type="button" data-state="paused" aria-label="Lire l'animation">
+      <svg class="icon-pause" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="4" height="12" rx="1"/><rect x="9" y="2" width="4" height="12" rx="1"/></svg>
+      <svg class="icon-play" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11a.5.5 0 0 0 .77.42l8.5-5.5a.5.5 0 0 0 0-.84l-8.5-5.5A.5.5 0 0 0 4 2.5z"/></svg>
+      <span class="motion-toggle__label">Lecture</span>
+    </button>
+    <div class="hero__card">
+      <p class="eyebrow">Pathologie spatiale des tumeurs humaines</p>
+      <h1 id="hero-h">Chaque cellule, à&nbsp;sa place.</h1>
+      <p class="hero__lead">Nous cartographions les tumeurs humaines une cellule à la fois pour comprendre comment elles naissent, comment elles se cachent et comment les traiter.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#research">Voir nos recherches</a>
+        <a class="btn btn--outline" href="#join">Se joindre au laboratoire</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- LEGEND: what the colours in the pictures mean -->
+<section class="wrap legend" aria-label="Signification des couleurs">
+  <ul class="chips">
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#F9F598"></span><span class="dot" style="background:#F7DE71"></span><span class="dot" style="background:#F5B840"></span><span class="dot" style="background:#EC7E0C"></span><span class="dot" style="background:#C5590A"></span><span class="dot" style="background:#F9B2CB"></span><span class="dot" style="background:#F27FA8"></span><span class="dot" style="background:#DE5C8C"></span></span>Cellules tumorales</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#4F7DD1"></span></span>Stroma</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#A58BF0"></span></span>Muscle lisse</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#FF5D5D"></span></span>Vaisseaux sanguins</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#35D6D0"></span></span>Lymphocytes T et cellules NK</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#E65FC8"></span></span>Cellules myéloïdes</li>
+  </ul>
+</section>
+
+<!-- RESEARCH: three parts of one programme. To change one, edit the label, the h3 and the p inside its <article>. -->
+<section class="wrap section" id="research" aria-labelledby="research-h">
+  <h2 id="research-h">Trois questions qui guident nos travaux</h2>
+  <p class="section__lead">Trois volets d'un même programme, chacun nourrissant le suivant.</p>
+  <div class="cards">
+    <article class="card card--violet">
+      <img src="../assets/img/card-glands-infiltrate.webp" width="800" height="800" loading="lazy" alt="Carte cellulaire d'une tumeur glandulaire&nbsp;: glandes tumorales en ambre, entourées de nombreux lymphocytes T en turquoise, avec du muscle lisse et des vaisseaux sanguins.">
+      <div class="card__body">
+        <p class="card__label">Caractérisation moléculaire</p>
+        <h3>De quoi cette tumeur est-elle faite?</h3>
+        <p>Nous caractérisons les tumeurs en profondeur&nbsp;: leur ADN, leurs marques épigénétiques, leurs protéines, et chaque cellule cartographiée à sa place.</p>
+      </div>
+    </article>
+    <article class="card card--teal">
+      <img src="../assets/img/card-sheets.webp" width="800" height="800" loading="lazy" alt="Carte cellulaire d'une tumeur qui forme une nappe compacte de cellules, dessinées en tons de rose, sans glandes.">
+      <div class="card__body">
+        <p class="card__label">Développement de modèles</p>
+        <h3>Peut-on la reconstruire en laboratoire?</h3>
+        <p>Ce que nous apprenons des tissus de patientes guide les modèles que nous construisons, afin que chaque observation puisse être mise à l'épreuve dans un système vivant.</p>
+      </div>
+    </article>
+    <article class="card card--amber">
+      <img src="../assets/img/card-sheets-infiltrate.webp" width="800" height="800" loading="lazy" alt="Carte cellulaire d'une tumeur en nappe, en rose, mêlée de cellules stromales en bleu et de lymphocytes T en turquoise.">
+      <div class="card__body">
+        <p class="card__label">Découverte de médicaments</p>
+        <h3>Où est-elle vulnérable?</h3>
+        <p>Dans ces modèles, nous cherchons des traitements qui exploitent ce que la tumeur a perdu, puis nous revenons aux tissus de patientes pour voir qui pourrait en bénéficier.</p>
+      </div>
+    </article>
+  </div>
+  <!-- PUBLICATIONS: first- and last-author papers, newest first. To add one, copy an <li> line and edit the title, links, authors, journal and year. -->
+  <div class="pubs" id="publications">
+    <h3>Publications</h3>
+    <ol lang="en">
+      <li><a class="pub__title" href="https://doi.org/10.1097/PAP.0000000000000566">SWI/SNF Complex Alterations in Gynecologic Tumors.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Howitt BE, Kolin DL. <em>Adv Anat Pathol</em>. 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43142679/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type.</a><br><span class="pub__meta">Diwan SS, Akiki G, Kommoss FKF, … <strong>Tessier-Cloutier B</strong>. <em>Mod Pathol</em>. 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43020430/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.ijgc.2026.104690">Homologous recombination-deficient high-grade serous ovarian cancers exhibit distinct morphological features.</a><br><span class="pub__meta">Hanna K, Levin G, Al Nasir M, … <strong>Tessier-Cloutier B</strong>. <em>Int J Gynecol Cancer</em>. 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/42091345/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights.</a><br><span class="pub__meta">Charbel A, Akiki G, Diwan SS, … <strong>Tessier-Cloutier B</strong>. <em>J Pathol</em>. 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/41320640/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.modpat.2023.100374">Dedifferentiated and Undifferentiated Ovarian Carcinoma: An Aggressive and Molecularly Distinct Ovarian Tumor Characterized by Frequent SWI/SNF Complex Inactivation.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Kommoss FKF, Kolin DL, … Lee CH. <em>Mod Pathol</em>. 2024. <a href="https://pubmed.ncbi.nlm.nih.gov/37925057/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.3390/cancers15174229">ARID1B Immunohistochemistry Is an Important Test for the Diagnosis of Dedifferentiated and Undifferentiated Gynecologic Malignancies.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>. <em>Cancers (Basel)</em>. 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37686505/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1111/his.14926">Small-cell carcinoma of the ovary hypercalcaemic type shows a wild-type immunohistochemical staining pattern of p53.</a><br><span class="pub__meta">Kommoss FKF, Schmidt D, Kommoss F, <strong>Tessier-Cloutier B</strong>. <em>Histopathology</em>. 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37067676/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1111/his.14639">Endometrial neuroendocrine carcinoma and undifferentiated carcinoma are distinct entities with overlap in neuroendocrine marker expression.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Kang EY, Alex D, … Lee CH. <em>Histopathology</em>. 2022. <a href="https://pubmed.ncbi.nlm.nih.gov/35394077/">PubMed</a></span></li>
+    </ol>
+    <details class="pubs__more">
+      <summary>Afficher 17 articles antérieurs</summary>
+      <ol lang="en">
+      <li><a class="pub__title" href="https://doi.org/10.1002/cjp2.265">The impact of whole genome and transcriptome analysis (WGTA) on predictive biomarker discovery and diagnostic accuracy of advanced malignancies.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Grewal JK, Jones MR, … Yip S. <em>J Pathol Clin Res</em>. 2022. <a href="https://pubmed.ncbi.nlm.nih.gov/35257510/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1002/path.5836">SWI/SNF-deficient undifferentiated malignancies: where to draw the line.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Kleinman CL, Foulkes WD. <em>J Pathol</em>. 2022. <a href="https://pubmed.ncbi.nlm.nih.gov/34767264/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1002/cjp2.204">The presence of tumour-infiltrating neutrophils is an independent adverse prognostic feature in clear cell renal cell carcinoma.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Twa DD, Marzban M, … Salina D. <em>J Pathol Clin Res</em>. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33665979/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1002/cjp2.188">SWI/SNF-deficiency defines highly aggressive undifferentiated endometrial carcinoma.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Coatham M, Carey M, … Lee CH. <em>J Pathol Clin Res</em>. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33125840/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1038/s41379-020-00651-3">Molecular characterization of invasive and in situ squamous neoplasia of the vulva and implications for morphologic diagnosis and outcome.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Pors J, Thompson E, … Hoang LN. <em>Mod Pathol</em>. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/32792599/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1111/his.14096">Loss of switch/sucrose non-fermenting complex protein expression in undifferentiated gastrointestinal and pancreatic carcinomas.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Schaeffer DF, Bacani J, … Lee CH. <em>Histopathology</em>. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32413172/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.humpath.2020.02.006">Proteomic analysis of transitional cell carcinoma-like variant of tubo-ovarian high-grade serous carcinoma.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Cochrane DR, Karnezis AN, … Kommoss F. <em>Hum Pathol</em>. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32360491/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1038/s41379-020-0524-1">Major p53 immunohistochemical patterns in in situ and invasive squamous cell carcinomas of the vulva and correlation with TP53 mutation status.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Kortekaas KE, Thompson E, … Hoang LN. <em>Mod Pathol</em>. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32203095/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1186/s13000-019-0843-z">Off-label use of common predictive biomarkers in gastrointestinal malignancies: a critical appraisal.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Cai E, Schaeffer DF. <em>Diagn Pathol</em>. 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/31221175/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1136/lupus-2019-000324">Cell of origin in diffuse large B-cell lymphoma in systemic lupus erythematosus: molecular and clinical factors associated with survival.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Twa DD, Baecklund E, … Bernatsky S. <em>Lupus Sci Med</em>. 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/31205728/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1111/his.13525">Frequent loss of claudin-4 expression in dedifferentiated and undifferentiated endometrial carcinomas.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Soslow RA, Stewart CJR, … Lee CH. <em>Histopathology</em>. 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/29671892/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1186/s12885-017-3634-5">Programmed cell death ligand 1 cut-point is associated with reduced disease specific survival in resected pancreatic ductal adenocarcinoma.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Kalloger SE, Al-Kandari M, … Schaeffer DF. <em>BMC Cancer</em>. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28870260/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1111/his.13239">Molecular subtyping of mammary-like adenocarcinoma of the vulva shows molecular similarity to breast carcinomas.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Asleh-Aburaya K, Shah V, … Gilks CB. <em>Histopathology</em>. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28418164/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1177/0961203315575587">What investigations are needed to optimally monitor for malignancies in SLE?</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Clarke AE, Pineau CA, … Bernatsky S. <em>Lupus</em>. 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/25742688/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.rdc.2014.04.005">Systemic lupus erythematosus and malignancies: a review article.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Clarke AE, Ramsey-Goldman R, … Bernatsky S. <em>Rheum Dis Clin North Am</em>. 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/25034158/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1016/j.humpath.2014.03.016">Aberrant expression of neuroendocrine markers in angiosarcoma: a potential diagnostic pitfall.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Costa FD, Tazelaar HD, Folpe AL. <em>Hum Pathol</em>. 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/24846674/">PubMed</a></span></li>
+      <li><a class="pub__title" href="https://doi.org/10.1159/000353138">Breast cancer in systemic lupus erythematosus.</a><br><span class="pub__meta"><strong>Tessier-Cloutier B</strong>, Clarke AE, Ramsey-Goldman R, … Bernatsky S. <em>Oncology</em>. 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/23887245/">PubMed</a></span></li>
+      </ol>
+    </details>
+    <p class="pubs__all"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Tessier-Cloutier+B%5BAuthor%5D&amp;sort=date">Toutes les publications sur PubMed</a></p>
+  </div>
+</section>
+
+<!-- SPATIAL BIOLOGY: the animation of cells moving from their place in the tissue to their expression clusters -->
+<div class="wrap wrap--wide">
+  <section class="spatial" aria-labelledby="spatial-h">
+    <div class="spatial__text">
+      <h2 id="spatial-h">Tumeur et microenvironnement, cellule par cellule</h2>
+      <p>L'analyse approfondie de la biologie spatiale nous renseigne sur les différentes populations cellulaires d'une tumeur et de son microenvironnement.</p>
+      <p class="spatial__small">Dans l'animation, les cellules d'une coupe tumorale quittent leur place dans le tissu et se regroupent selon les gènes qu'elles expriment.</p>
+    </div>
+    <div class="loop" data-loop>
+      <video muted loop playsinline preload="none" poster="../assets/img/morph-poster.webp" width="1280" height="720" aria-label="Animation&nbsp;: les cellules d'une coupe tumorale quittent leur place dans le tissu, se regroupent en amas selon l'expression des gènes, puis reviennent.">
+        <source src="../assets/video/morph.mp4" type="video/mp4">
+      </video>
+      <button class="motion-toggle" type="button" data-state="paused" aria-label="Lire l'animation">
+        <svg class="icon-pause" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="4" height="12" rx="1"/><rect x="9" y="2" width="4" height="12" rx="1"/></svg>
+        <svg class="icon-play" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11a.5.5 0 0 0 .77.42l8.5-5.5a.5.5 0 0 0 0-.84l-8.5-5.5A.5.5 0 0 0 4 2.5z"/></svg>
+        <span class="motion-toggle__label">Lecture</span>
+      </button>
+    </div>
+  </section>
+</div>
+
+<!-- NEWS: newest first. To add an item, copy one <li> line, paste it at the top of the list and edit it. -->
+<section class="wrap news" id="news" aria-labelledby="news-h">
+  <h2 id="news-h">Nouvelles</h2>
+  <ul>
+    <li><span class="tag tag--amber">Déc. 2026</span><span>Nouvel article de synthèse dans <em lang="en">Advances in Anatomic Pathology</em>&nbsp;: <a href="https://doi.org/10.1097/PAP.0000000000000566">les altérations du complexe SWI/SNF dans les tumeurs gynécologiques</a>, avec Brooke Howitt et David Kolin.</span></li>
+    <li><span class="tag tag--teal">Nov. 2026</span><span>Nouvelle étude dans <em lang="en">Modern Pathology</em>, menée par Sarah-Slim Diwan&nbsp;: <a href="https://doi.org/10.1016/j.modpat.2026.101117">la méthylation de l'ADN sépare le carcinome à petites cellules de l'ovaire de type hypercalcémique en deux sous-types, qui diffèrent aussi au microscope</a>.</span></li>
+  </ul>
+</section>
+
+<!-- PEOPLE: each person is one <details class="person"> block; clicking the tile opens the list of papers. To add a person, copy a whole block and edit the name, the role and the <li> lines. -->
+<section class="wrap people" id="people" aria-labelledby="people-h">
+  <h2 id="people-h">Équipe</h2>
+  <div class="people__grid">
+    <details class="person">
+      <summary>
+        <img class="avatar avatar--photo" src="../assets/img/basile-tessier-cloutier.webp" width="88" height="88" alt="Portrait de Basile Tessier-Cloutier">
+        <span class="person__name">Basile Tessier-Cloutier</span>
+        <span class="person__role">Chercheur principal</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1097/PAP.0000000000000566">SWI/SNF Complex Alterations in Gynecologic Tumors</a> <span class="pub__meta"><em>Adv Anat Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.ijgc.2026.104948">Exploring the association between homologous recombination status, KELIM, and resectability in high-grade serous ovarian cancer</a> <span class="pub__meta"><em>Int J Gynecol Cancer</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.modpat.2026.101041">Integrated Clinicopathologic and Multiomic Profiling Reveals MEIS1-Rearranged Sarcoma as a Distinct Entity With 2 Prognostic Subgroups</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.21037/cco-2026-1-0013">Optimizing media composition for patient-derived organoids in ovarian cancer: a narrative review</a> <span class="pub__meta"><em>Chin Clin Oncol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.3390/curroncol33060330">Consensus Statement from the Society of Gynecologic Oncology of Canada on Folate Receptor α Testing in Ovarian Cancer</a> <span class="pub__meta"><em>Curr Oncol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.pathol.2026.03.011">Low-grade endometrial stromal sarcoma harbouring a MEAF6::PHF1 fusion with neuroendocrine features and high-grade transformation</a> <span class="pub__meta"><em>Pathology</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.ijgc.2026.104690">Homologous recombination-deficient high-grade serous ovarian cancers exhibit distinct morphological features</a> <span class="pub__meta"><em>Int J Gynecol Cancer</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights</a> <span class="pub__meta"><em>J Pathol</em>, 2026</span></li>
+        </ol>
+        <p class="person__all"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Tessier-Cloutier+B%5BAuthor%5D&amp;sort=date">Toutes les publications sur PubMed</a></p>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#B8F090" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Céline Domecq</span>
+        <span class="person__role">Assistante de recherche</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1038/s41431-026-02248-x">Characterisation of a Portuguese origin founder missense variant in MSH6</a> <span class="pub__meta"><em>Eur J Hum Genet</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1111/his.70155">Hiding in plain sight: DICER1-associated yolk sac tumour masquerading as an endometrioid carcinoma of the ovary</a> <span class="pub__meta"><em>Histopathology</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1136/jmg-2025-111365">The SINEs were there: identification of a pathogenic Alu insertion in a patient with DICER1-related tumour predisposition</a> <span class="pub__meta"><em>J Med Genet</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1136/jmg-2025-111441">ATM c.7374_7375insAlu is a French-Canadian founder pathogenic variant associated with predisposition to pancreatic and breast cancer</a> <span class="pub__meta"><em>J Med Genet</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1038/s44276-024-00045-x">Founder pathogenic variants in colorectal neoplasia susceptibility genes in Ashkenazi Jews undergoing colonoscopy</a> <span class="pub__meta"><em>BJC Rep</em>, 2024</span></li>
+          <li><a href="https://doi.org/10.1002/gcc.23221">Segregation, immunohistochemical, molecular and functional analyses classify a novel missense variant in fumarate hydratase (FH) as pathogenic</a> <span class="pub__meta"><em>Genes Chromosomes Cancer</em>, 2024</span></li>
+          <li><a href="https://doi.org/10.1097/PAS.0000000000002088">Unusual Aspects of Small Cell Carcinoma of the Ovary of Hypercalcaemic Type: Retained SMARCA4 Immunohistochemical Staining and Positive Staining With TLE1</a> <span class="pub__meta"><em>Am J Surg Pathol</em>, 2023</span></li>
+          <li><a href="https://doi.org/10.6004/jnccn.2021.7107">Is Biannual Surveillance for Pancreatic Cancer Sufficient in Individuals With Genetic Syndromes or Familial Pancreatic Cancer?</a> <span class="pub__meta"><em>J Natl Compr Canc Netw</em>, 2022</span></li>
+          <li><a href="https://doi.org/10.3389/fonc.2022.860767">Intra-Tumoral CD8+ T-Cell Infiltration and PD-L1 Positivity in Homologous Recombination Deficient Pancreatic Ductal Adenocarcinoma</a> <span class="pub__meta"><em>Front Oncol</em>, 2022</span></li>
+          <li><a href="https://doi.org/10.1136/jmedgenet-2021-108269">Long-term tumour dormancy in a BRCA1 heterozygote</a> <span class="pub__meta"><em>J Med Genet</em>, 2023</span></li>
+          <li><a href="https://doi.org/10.1136/jmedgenet-2021-108054">Oncology clinic-based germline genetic testing for exocrine pancreatic cancer enables timely return of results and unveils low uptake of cascade testing</a> <span class="pub__meta"><em>J Med Genet</em>, 2022</span></li>
+          <li><a href="https://doi.org/10.1158/1078-0432.CCR-20-1439">A Preclinical Trial and Molecularly Annotated Patient Cohort Identify Predictive Biomarkers in Homologous Recombination-deficient Pancreatic Cancer</a> <span class="pub__meta"><em>Clin Cancer Res</em>, 2020</span></li>
+          <li><a href="https://doi.org/10.1371/journal.pgen.1008344">A region-based gene association study combined with a leave-one-out sensitivity analysis identifies SMG1 as a pancreatic cancer susceptibility gene</a> <span class="pub__meta"><em>PLoS Genet</em>, 2019</span></li>
+        </ol>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#35D6D0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Gaëlle Akiki</span>
+        <span class="person__role">Doctorat en cours</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.21037/cco-2026-1-0013">Optimizing media composition for patient-derived organoids in ovarian cancer: a narrative review</a> <span class="pub__meta"><em>Chin Clin Oncol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights</a> <span class="pub__meta"><em>J Pathol</em>, 2026</span></li>
+        </ol>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#A58BF0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Sarah-Slim Diwan</span>
+        <span class="person__role">Doctorat en cours</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.ijgc.2026.104690">Homologous recombination-deficient high-grade serous ovarian cancers exhibit distinct morphological features</a> <span class="pub__meta"><em>Int J Gynecol Cancer</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights</a> <span class="pub__meta"><em>J Pathol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.celrep.2024.114695">Paraspeckle-independent co-transcriptional regulation of nuclear microRNA biogenesis by SFPQ</a> <span class="pub__meta"><em>Cell Rep</em>, 2024</span></li>
+          <li><a href="https://doi.org/10.3390/antibiotics10040433">The Bacterial Genomic Context of Highly Trimethoprim-Resistant DfrB Dihydrofolate Reductases Highlights an Emerging Threat to Public Health</a> <span class="pub__meta"><em>Antibiotics (Basel)</em>, 2021</span></li>
+        </ol>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#FF5D5D" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Indel Niles</span>
+        <span class="person__role">Doctorat en cours</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
+        </ol>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#8FB2F5" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Roxanne Lacouline-Boulanger</span>
+        <span class="person__role">Maîtrise en cours</span>
+        <span class="visually-hidden">Afficher ou masquer les publications</span>
+      </summary>
+      <div class="person__pubs">
+        <ol lang="en">
+          <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.pathol.2026.03.011">Low-grade endometrial stromal sarcoma harbouring a MEAF6::PHF1 fusion with neuroendocrine features and high-grade transformation</a> <span class="pub__meta"><em>Pathology</em>, 2026</span></li>
+          <li><a href="https://doi.org/10.1016/j.ijgc.2026.104690">Homologous recombination-deficient high-grade serous ovarian cancers exhibit distinct morphological features</a> <span class="pub__meta"><em>Int J Gynecol Cancer</em>, 2026</span></li>
+        </ol>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- JOIN -->
+<div class="wrap wrap--wide" id="join">
+  <section class="join" aria-labelledby="join-h">
+    <div class="join__text">
+      <h2 id="join-h">Venez travailler avec nous</h2>
+      <p>Nous accueillons les demandes des étudiantes et étudiants, des stagiaires postdoctoraux et des collaborateurs qui souhaitent travailler sur ces questions.</p>
+      <a class="btn" href="mailto:basile.tessiercloutier@mcgill.ca?subject=Travailler%20avec%20le%20Laboratoire%20Tessier-Cloutier">Écrivez-nous</a>
+    </div>
+    <div class="join__image" role="img" aria-label="Carte cellulaire de glandes tumorales de plusieurs types, à côté du muscle lisse de la paroi utérine."></div>
+  </section>
+</div>
+
+<!-- SUPPORT: how to give, and who funds the lab. To add a funder, copy one <li> line in the list. -->
+<div class="wrap wrap--wide" id="support">
+  <section class="support" aria-labelledby="support-h">
+    <div class="support__text">
+      <h2 id="support-h">Soutenez la recherche sur les cancers gynécologiques agressifs</h2>
+      <p>Certains des cancers que nous étudions sont rares, touchent des femmes jeunes et demeurent difficiles à traiter. La philanthropie nous permet d'avancer plus vite sur des questions que les subventions tardent à financer&nbsp;: premières expériences, nouveaux modèles tumoraux et formation de jeunes scientifiques.</p>
+      <a class="btn" href="mailto:basile.tessiercloutier@mcgill.ca?subject=Soutenir%20le%20Laboratoire%20Tessier-Cloutier">Écrivez-nous au sujet d'un don</a>
+      <p class="support__small">Les dons sont traités par la Fondation du Centre universitaire de santé McGill. Veuillez ne pas transmettre de renseignements bancaires ou de carte de crédit par courriel.</p>
+    </div>
+    <div class="funders">
+      <h3>Nos recherches sont soutenues par</h3>
+      <ul>
+        <li>Instituts de recherche en santé du Canada (IRSC)</li>
+        <li>Fonds de recherche du Québec – Santé (FRQS)</li>
+        <li>Réseau des centres d'oncologie du Marathon de l'espoir (MOHCCN)</li>
+        <li>Fondation de l'Hôpital général de Montréal</li>
+        <li>Fondation du Centre universitaire de santé McGill</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="wrap site-footer" id="contact">
+  <div><strong>Laboratoire Tessier-Cloutier</strong><br>Département de pathologie, Université McGill<br>Programme de recherche sur le cancer, Institut de recherche du Centre universitaire de santé McGill</div>
+  <div>1001, boulevard Décarie<br>Montréal (Québec) H4A 3J1<br>Canada<br><a href="mailto:basile.tessiercloutier@mcgill.ca">basile.tessiercloutier@mcgill.ca</a></div>
+</footer>
+
+<script src="../js/site.js?v=10" defer></script>
+</body>
+</html>

@@ -1,6 +1,9 @@
 # Updating the site
 
-Everything on the home page is in `index.html`. Each section starts with a comment in capitals (`<!-- NEWS ... -->`) that says how to change it. Edit the file on github.com (open the file, click the pencil, change the text, click "Commit changes"); the live site updates within a minute or two.
+Everything on the home page is in `index.html` (English) and `fr/index.html` (French). Each section starts with a comment in capitals (`<!-- NEWS ... -->`) that says how to change it. Edit the file on github.com (open the file, click the pencil, change the text, click "Commit changes"); the live site updates within a minute or two.
+
+## The French page
+The French version of the home page is `fr/index.html`. It has the same sections and the same comments as `index.html`, so every change described below is made twice: once in `index.html` and once, in French, in `fr/index.html`. Titles of papers stay in English on both pages. In the French file, links to images and other files start with `../` (for example `../assets/img/NAME.webp`). The round FR / EN button in the header switches between the two pages.
 
 ## Add a news item
 In the NEWS section, copy one whole line that starts with `<li>` and paste it as the first line of the list. Change the date and the text. The coloured tag can be `tag--amber`, `tag--teal` or `tag--violet`.
@@ -25,8 +28,8 @@ In the SUPPORT section, copy one `<li>` line in the list and change the name.
 Put the new file in `assets/img/` or `assets/video/` under the same name as the one it replaces. Keep images under about 400 kB and videos under about 6 MB. Write the `alt` text to say what the picture shows.
 
 ## After changing `css/site.css` or `js/site.js`
-In `index.html`, raise the number in `site.css?v=9` and `site.js?v=9` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
+In `index.html` and `fr/index.html`, raise the number in `site.css?v=10` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
 
 ## At launch
-1. Remove the line `<meta name="robots" content="noindex">` from `index.html`.
+1. Remove the line `<meta name="robots" content="noindex">` from `index.html` and from `fr/index.html`.
 2. Check that no `[` placeholders remain.
