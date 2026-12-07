@@ -7,7 +7,7 @@ In the NEWS section, copy one whole line that starts with `<li>` and paste it as
 
 ## Add or remove a person
 In the PEOPLE section, copy one block from `<div class="person">` to its closing `</div>`, paste it after the last person, and change the name and role. To use a photo instead of the coloured circle, put a square image in `assets/img/` and replace the whole `<div class="avatar" ...>...</div>` with:
-`<img class="avatar" src="assets/img/NAME.webp" width="88" height="88" alt="">`
+`<img class="avatar avatar--photo" src="assets/img/NAME.webp" width="88" height="88" alt="Portrait of NAME">`
 
 ## Add a publication
 In the PUBLICATIONS block (inside the RESEARCH section), copy the first `<li>` line, paste it above the others and change the DOI link, the title, the authors, the journal, the year and the PubMed number. The lab head's name is wrapped in `<strong>`.
