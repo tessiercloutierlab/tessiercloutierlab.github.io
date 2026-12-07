@@ -163,8 +163,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* People: each tile is a button that opens that person's papers */
 .people { padding-bottom: 64px; }
 .people__grid { align-items: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin-top: 24px; }
-.person { min-width: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--card); transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
-.person:hover { transform: translateY(-3px) scale(1.015); border-color: var(--ink); box-shadow: 0 10px 24px rgba(11, 19, 32, 0.12); }
+.person { min-width: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--card); transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.person:hover { transform: translateY(-5px) scale(1.03); border-color: var(--ink); box-shadow: 0 14px 30px rgba(11, 19, 32, 0.16); }
 .person[open] { border-color: var(--ink); }
 .person summary { position: relative; display: block; padding: 24px; border-radius: 20px; cursor: pointer; list-style: none; }
 .person summary::-webkit-details-marker { display: none; }
@@ -172,15 +172,13 @@ ul { list-style: none; margin: 0; padding: 0; }
 .avatar--photo { display: block; object-fit: cover; border: 3px solid var(--amber); }
 .person__name { display: block; margin-top: 14px; font-weight: 600; font-size: 1.125rem; }
 .person__role { display: block; font-size: 0.9375rem; color: var(--muted); }
-.person__chev { position: absolute; top: 24px; right: 24px; color: var(--muted); transition: transform 0.15s ease; }
-.person[open] .person__chev { transform: rotate(180deg); }
 .person__pubs { padding: 0 24px 20px; }
 .person__pubs ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .person__pubs li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 0.9375rem; }
 .person__pubs li:first-child { border-top: 0; }
 .person__pubs a { text-underline-offset: 3px; }
 .person__all { margin-top: 10px; font-size: 0.9375rem; font-weight: 600; }
-@media (prefers-reduced-motion: reduce) { .person, .person__chev { transition: none; } .person:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .person { transition: none; } .person:hover { transform: none; } }
 
 /* Join */
 .join { display: flex; flex-wrap: wrap; border-radius: 28px; overflow: hidden; background: var(--coral); }

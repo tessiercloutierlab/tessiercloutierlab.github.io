@@ -24,6 +24,9 @@ In the SUPPORT section, copy one `<li>` line in the list and change the name.
 ## Change an image or animation
 Put the new file in `assets/img/` or `assets/video/` under the same name as the one it replaces. Keep images under about 400 kB and videos under about 6 MB. Write the `alt` text to say what the picture shows.
 
+## After changing `css/site.css` or `js/site.js`
+In `index.html`, raise the number in `site.css?v=9` and `site.js?v=9` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
+
 ## At launch
 1. Remove the line `<meta name="robots" content="noindex">` from `index.html`.
 2. Check that no `[` placeholders remain.
