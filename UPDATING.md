@@ -30,6 +30,5 @@ Put the new file in `assets/img/` or `assets/video/` under the same name as the 
 ## After changing `css/site.css` or `js/site.js`
 In `index.html` and `fr/index.html`, raise the number in `site.css?v=10` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
 
-## At launch
-1. Remove the line `<meta name="robots" content="noindex">` from `index.html` and from `fr/index.html`.
-2. Check that no `[` placeholders remain.
+## Launched on 7 December 2026
+The line that kept search engines away (`noindex`) was removed from `index.html` and `fr/index.html`, and `sitemap.xml` and `robots.txt` were added. Both list the two addresses of the site (`/` and `/fr/`): if a page is ever added, add its address to `sitemap.xml`. The "page not found" page (`404.html`) keeps its own `noindex` line on purpose.

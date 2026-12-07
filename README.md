@@ -17,7 +17,7 @@ The site is plain HTML, CSS and JavaScript. There is no build step: what is in t
 
 ## Status
 
-Draft, published for preview. `index.html` and `fr/index.html` carry `<meta name="robots" content="noindex">` so that search engines stay away. Remove that line from both at launch. The publication list comes from PubMed (first- and last-author papers of B. Tessier-Cloutier, retrieved 6 December 2026).
+Launched on 7 December 2026 at https://tessiercloutierlab.com (search engines may index both pages; `sitemap.xml` and `robots.txt` list them). The publication list comes from PubMed (first- and last-author papers of B. Tessier-Cloutier, retrieved 6 December 2026).
 
 ## Images
 
