@@ -68,13 +68,12 @@
 <!-- LEGEND: what the colours in the pictures mean -->
 <section class="wrap legend" aria-label="What the colours mean">
   <ul class="chips">
-    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#F9F598"></span><span class="dot" style="background:#F7DE71"></span><span class="dot" style="background:#F5B840"></span><span class="dot" style="background:#EC7E0C"></span><span class="dot" style="background:#C5590A"></span><span class="dot" style="background:#E9F659"></span></span>Epithelium, in shades by subgroup</li>
+    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#F9F598"></span><span class="dot" style="background:#F7DE71"></span><span class="dot" style="background:#F5B840"></span><span class="dot" style="background:#EC7E0C"></span><span class="dot" style="background:#C5590A"></span><span class="dot" style="background:#E9F659"></span><span class="dot" style="background:#F9B2CB"></span><span class="dot" style="background:#F27FA8"></span><span class="dot" style="background:#DE5C8C"></span></span>Tumour cells</li>
     <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#4F7DD1"></span></span>Stroma</li>
     <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#A58BF0"></span></span>Smooth muscle</li>
     <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#FF5D5D"></span></span>Blood vessels</li>
     <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#35D6D0"></span></span>T and NK cells</li>
     <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#E65FC8"></span></span>Myeloid cells</li>
-    <li><span class="swatches" aria-hidden="true"><span class="dot" style="background:#F9B2CB"></span><span class="dot" style="background:#F27FA8"></span><span class="dot" style="background:#DE5C8C"></span></span>Tumour without epithelial markers</li>
   </ul>
 </section>
 
@@ -147,12 +146,13 @@
   </div>
 </section>
 
-<!-- THE SAME CELLS, SEEN TWICE -->
-<section class="band--dark" aria-labelledby="twice-h">
-  <div class="wrap twice">
-    <div class="twice__text">
-      <h2 id="twice-h">The same cells, seen twice</h2>
-      <p>First where they sit in the tissue. Then arranged by the genes they express, so that cells of a kind land together. About 3,200 cells make the trip and come back.</p>
+<!-- SPATIAL BIOLOGY: the animation of cells moving from their place in the tissue to their expression clusters -->
+<div class="wrap wrap--wide">
+  <section class="spatial" aria-labelledby="spatial-h">
+    <div class="spatial__text">
+      <h2 id="spatial-h">Tumour and microenvironment, cell by cell</h2>
+      <p>In-depth analysis of spatial biology gives us insight into the different cell populations of a tumour and its microenvironment.</p>
+      <p class="spatial__small">In the animation, the cells of one tumour section leave their places in the tissue and regroup by the genes they express.</p>
     </div>
     <div class="loop" data-loop>
       <video muted loop playsinline preload="none" poster="assets/img/morph-poster.webp" width="1280" height="720" aria-label="Animation: the cells of a tumour section leave their places in the tissue, regroup into clusters by gene expression, then return.">
@@ -164,8 +164,8 @@
         <span class="motion-toggle__label">Play</span>
       </button>
     </div>
-  </div>
-</section>
+  </section>
+</div>
 
 <!-- NEWS: newest first. To add an item, copy one <li> line, paste it at the top of the list and edit it. -->
 <section class="wrap news" id="news" aria-labelledby="news-h">
@@ -176,16 +176,19 @@
   </ul>
 </section>
 
-<!-- PEOPLE: to add a person, copy one <div class="person"> block and edit the name and role. Each tile has a <details> list of that person's papers: add a paper by copying one <li> line. -->
+<!-- PEOPLE: each person is one <details class="person"> block; clicking the tile opens the list of papers. To add a person, copy a whole block and edit the name, the role and the <li> lines. -->
 <section class="wrap people" id="people" aria-labelledby="people-h">
   <h2 id="people-h">People</h2>
   <div class="people__grid">
-    <div class="person">
-      <img class="avatar avatar--photo" src="assets/img/basile-tessier-cloutier.webp" width="88" height="88" alt="Portrait of Basile Tessier-Cloutier">
-      <div class="person__name">Basile Tessier-Cloutier</div>
-      <div class="person__role">Principal investigator</div>
-      <details class="person__pubs">
-        <summary>10 most recent publications</summary>
+    <details class="person">
+      <summary>
+        <img class="avatar avatar--photo" src="assets/img/basile-tessier-cloutier.webp" width="88" height="88" alt="Portrait of Basile Tessier-Cloutier">
+        <span class="person__name">Basile Tessier-Cloutier</span>
+        <span class="person__role">Principal investigator</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1097/PAP.0000000000000566">SWI/SNF Complex Alterations in Gynecologic Tumors</a> <span class="pub__meta"><em>Adv Anat Pathol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
@@ -199,14 +202,17 @@
           <li><a href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights</a> <span class="pub__meta"><em>J Pathol</em>, 2026</span></li>
         </ol>
         <p class="person__all"><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Tessier-Cloutier+B%5BAuthor%5D&amp;sort=date">All publications on PubMed</a></p>
-      </details>
-    </div>
-    <div class="person">
-      <div class="avatar" style="background:#B8F090" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></div>
-      <div class="person__name">Céline Domecq</div>
-      <div class="person__role">Research assistant</div>
-      <details class="person__pubs">
-        <summary>Publications (14)</summary>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#B8F090" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Céline Domecq</span>
+        <span class="person__role">Research assistant</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1038/s41431-026-02248-x">Characterisation of a Portuguese origin founder missense variant in MSH6</a> <span class="pub__meta"><em>Eur J Hum Genet</em>, 2026</span></li>
@@ -223,28 +229,34 @@
           <li><a href="https://doi.org/10.1158/1078-0432.CCR-20-1439">A Preclinical Trial and Molecularly Annotated Patient Cohort Identify Predictive Biomarkers in Homologous Recombination-deficient Pancreatic Cancer</a> <span class="pub__meta"><em>Clin Cancer Res</em>, 2020</span></li>
           <li><a href="https://doi.org/10.1371/journal.pgen.1008344">A region-based gene association study combined with a leave-one-out sensitivity analysis identifies SMG1 as a pancreatic cancer susceptibility gene</a> <span class="pub__meta"><em>PLoS Genet</em>, 2019</span></li>
         </ol>
-      </details>
-    </div>
-    <div class="person">
-      <div class="avatar" style="background:#35D6D0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></div>
-      <div class="person__name">Gaëlle Akiki</div>
-      <div class="person__role">PhD student</div>
-      <details class="person__pubs">
-        <summary>Publications (4)</summary>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#35D6D0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Gaëlle Akiki</span>
+        <span class="person__role">PhD student</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.21037/cco-2026-1-0013">Optimizing media composition for patient-derived organoids in ovarian cancer: a narrative review</a> <span class="pub__meta"><em>Chin Clin Oncol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1002/path.6486">Small cell neuroendocrine carcinoma of the cervix: diagnostic challenges and emerging molecular insights</a> <span class="pub__meta"><em>J Pathol</em>, 2026</span></li>
         </ol>
-      </details>
-    </div>
-    <div class="person">
-      <div class="avatar" style="background:#A58BF0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></div>
-      <div class="person__name">Sarah-Slim Diwan</div>
-      <div class="person__role">PhD student</div>
-      <details class="person__pubs">
-        <summary>Publications (6)</summary>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#A58BF0" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Sarah-Slim Diwan</span>
+        <span class="person__role">PhD student</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1016/j.modpat.2026.101117">Epigenetic Divergence Distinguishes Molecularly and Histologically Distinct Subtypes of Small Cell Carcinoma of the Ovary Hypercalcemic Type</a> <span class="pub__meta"><em>Mod Pathol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
@@ -253,32 +265,38 @@
           <li><a href="https://doi.org/10.1016/j.celrep.2024.114695">Paraspeckle-independent co-transcriptional regulation of nuclear microRNA biogenesis by SFPQ</a> <span class="pub__meta"><em>Cell Rep</em>, 2024</span></li>
           <li><a href="https://doi.org/10.3390/antibiotics10040433">The Bacterial Genomic Context of Highly Trimethoprim-Resistant DfrB Dihydrofolate Reductases Highlights an Emerging Threat to Public Health</a> <span class="pub__meta"><em>Antibiotics (Basel)</em>, 2021</span></li>
         </ol>
-      </details>
-    </div>
-    <div class="person">
-      <div class="avatar" style="background:#FF5D5D" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></div>
-      <div class="person__name">Indel Niles</div>
-      <div class="person__role">PhD student</div>
-      <details class="person__pubs">
-        <summary>Publications (1)</summary>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#FF5D5D" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Indel Niles</span>
+        <span class="person__role">PhD student</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
         </ol>
-      </details>
-    </div>
-    <div class="person">
-      <div class="avatar" style="background:#8FB2F5" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></div>
-      <div class="person__name">Roxanne Lacouline-Boulanger</div>
-      <div class="person__role">MSc student</div>
-      <details class="person__pubs">
-        <summary>Publications (3)</summary>
+      </div>
+    </details>
+    <details class="person">
+      <summary>
+        <span class="avatar" style="background:#8FB2F5" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#0B1320" stroke-width="2.5" stroke-linecap="round"><circle cx="20" cy="14" r="7"/><path d="M6 35c2-8 8-11 14-11s12 3 14 11"/></svg></span>
+        <span class="person__name">Roxanne Lacouline-Boulanger</span>
+        <span class="person__role">MSc student</span>
+        <span class="visually-hidden">Show or hide publications</span>
+        <svg class="person__chev" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l5 5 5-5"/></svg>
+      </summary>
+      <div class="person__pubs">
         <ol>
           <li><a href="https://doi.org/10.1097/AOG.0000000000006352">The Role of Molecular Characterization in Precision Medicine in Endometriosis</a> <span class="pub__meta"><em>Obstet Gynecol</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1016/j.pathol.2026.03.011">Low-grade endometrial stromal sarcoma harbouring a MEAF6::PHF1 fusion with neuroendocrine features and high-grade transformation</a> <span class="pub__meta"><em>Pathology</em>, 2026</span></li>
           <li><a href="https://doi.org/10.1016/j.ijgc.2026.104690">Homologous recombination-deficient high-grade serous ovarian cancers exhibit distinct morphological features</a> <span class="pub__meta"><em>Int J Gynecol Cancer</em>, 2026</span></li>
         </ol>
-      </details>
-    </div>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -300,7 +318,7 @@
     <div class="support__text">
       <h2 id="support-h">Support research on aggressive gynecologic cancers</h2>
       <p>Some of the cancers we study are rare, affect young women and remain hard to treat. Philanthropy lets us move faster on questions that grants are slow to fund: first experiments, new tumour models and the training of young scientists.</p>
-      <a class="btn" href="mailto:basile.tessiercloutier@mcgill.ca?subject=DONATION%20to%20TClab">Write to us about a gift</a>
+      <a class="btn" href="mailto:basile.tessiercloutier@mcgill.ca?subject=Supporting%20the%20Tessier-Cloutier%20Lab">Write to us about a gift</a>
       <p class="support__small">Gifts are processed by the McGill University Health Centre Foundation. Please do not send card or banking details by email.</p>
     </div>
     <div class="funders">
@@ -321,7 +339,6 @@
 <footer class="wrap site-footer" id="contact">
   <div><strong>Tessier-Cloutier Lab</strong><br>Department of Pathology, McGill University<br>Cancer Research Program, Research Institute of the McGill University Health Centre</div>
   <div>1001 Decarie Boulevard<br>Montreal, Quebec H4A 3J1<br>Canada<br><a href="mailto:basile.tessiercloutier@mcgill.ca">basile.tessiercloutier@mcgill.ca</a></div>
-  <div class="note">This site uses no cookies and no tracking.</div>
 </footer>
 
 <script src="js/site.js" defer></script>
