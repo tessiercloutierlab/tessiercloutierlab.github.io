@@ -74,8 +74,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .nav a:hover { background: #F1ECDF; color: var(--ink); }
 .nav .nav__cta { margin-left: 8px; padding: 0 20px; background: var(--ink); color: var(--ground); font-weight: 600; }
 .nav .nav__cta:hover { background: var(--ink-soft); color: var(--ground); }
-/* On a phone the four links fit on one line; the hero carries the "Join the lab" button. */
-@media (max-width: 600px) { .nav a { padding: 0 10px; } .nav .nav__cta { display: none; } }
+/* On a phone four links fit on one line: "Join us" is in the hero and the contact details are in the footer. */
+@media (max-width: 600px) { .nav a { padding: 0 10px; } .nav .nav__cta, .nav .nav__contact { display: none; } }
 
 /* Hero */
 .hero { position: relative; display: flex; align-items: flex-end; min-height: 640px; padding: 40px; border-radius: 28px; overflow: hidden; background: #F4ECD6 url("../assets/img/hero-poster.webp") center / cover no-repeat; }
@@ -175,6 +175,18 @@ ul { list-style: none; margin: 0; padding: 0; }
 .join__text p { margin: 12px 0 24px; font-size: 1.125rem; max-width: 30rem; }
 .join__image { flex: 1 1 420px; min-height: 280px; background: url("../assets/img/strip.webp") center / cover no-repeat; }
 @media (max-width: 600px) { .join { border-radius: 20px; } .join__text { padding: 32px 24px; } }
+
+/* Support */
+.support { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 48px; margin-top: 24px; padding: 56px; border-radius: 28px; background: var(--lime); }
+.support__text { flex: 1 1 380px; min-width: 0; }
+.support__text p { margin: 12px 0 24px; font-size: 1.125rem; max-width: 34rem; }
+.support__text .support__small { margin: 16px 0 0; font-size: 0.9375rem; }
+.funders { flex: 1 1 320px; min-width: 0; padding: 28px 32px; border-radius: 20px; background: var(--ground); }
+.funders h3 { font-family: var(--body); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.funders ul { margin-top: 8px; }
+.funders li { padding: 12px 0; border-top: 1px solid var(--line); font-weight: 500; }
+.funders li:first-child { border-top: 0; }
+@media (max-width: 600px) { .support { padding: 32px 24px; border-radius: 20px; } .funders { padding: 20px 24px; } }
 
 /* Footer */
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; padding-top: 40px; padding-bottom: 48px; font-size: 0.9375rem; color: var(--muted); }

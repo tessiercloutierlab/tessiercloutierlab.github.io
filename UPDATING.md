@@ -15,6 +15,9 @@ In the PUBLICATIONS block (inside the RESEARCH section), copy the first `<li>` l
 ## Change a research question
 In the RESEARCH section, each question is an `<article>`. Edit the text inside `<h3>` and `<p>`.
 
+## Add a funder
+In the SUPPORT section, copy one `<li>` line in the list and change the name.
+
 ## Change an image or animation
 Put the new file in `assets/img/` or `assets/video/` under the same name as the one it replaces. Keep images under about 400 kB and videos under about 6 MB. Write the `alt` text to say what the picture shows.
 
