@@ -114,6 +114,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .card { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; }
 .card img { width: 100%; height: 240px; object-fit: cover; }
 .card__body { display: flex; flex-direction: column; gap: 10px; padding: 28px; }
+.card__label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
 .card--amber { background: var(--amber); }
 .card--teal { background: var(--teal); }
 .card--violet { background: var(--violet); }
@@ -121,7 +122,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* Publications */
 .pubs { margin-top: 56px; }
 .pubs h3 { font-size: 1.75rem; }
-.pubs__lead { margin: 8px 0 20px; color: var(--muted); }
+.pubs h3 + ol { margin-top: 16px; }
 .pubs ol { list-style: none; margin: 0; padding: 0; }
 .pubs li { padding: 14px 0; border-top: 1px solid var(--line); }
 .pubs a { text-underline-offset: 3px; }
