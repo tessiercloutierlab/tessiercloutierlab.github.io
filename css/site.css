@@ -119,6 +119,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* Research */
 .section { padding-top: 56px; padding-bottom: 64px; }
 .section__lead { margin: 8px 0 32px; font-size: 1.125rem; color: var(--muted); }
+/* Topic tags under the Research heading */
+.topics { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: -12px 0 32px; }
+.topics__label { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.topics ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.topics li { padding: 7px 14px; border: 1.5px solid var(--ink); border-radius: 20px; font-size: 0.9375rem; font-weight: 500; }
 .cards { display: flex; flex-wrap: wrap; gap: 24px; }
 .card { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; }
 .card img { width: 100%; height: 240px; object-fit: cover; }
