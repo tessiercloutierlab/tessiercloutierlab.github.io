@@ -33,10 +33,13 @@ In the SUPPORT section, copy one `<li>` line in the list and change the name.
 Put the new file in `assets/img/` or `assets/video/` under the same name as the one it replaces. Keep images under about 400 kB and videos under about 6 MB. Write the `alt` text to say what the picture shows.
 
 ## After changing `css/site.css` or `js/site.js`
-In `index.html` and `fr/index.html`, raise the number in `site.css?v=11` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
+In `index.html` and `fr/index.html`, raise the number in `site.css?v=12` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
 
 ## Launched on 7 December 2026
 The line that kept search engines away (`noindex`) was removed from `index.html` and `fr/index.html`, and `sitemap.xml` and `robots.txt` were added. Both list the two addresses of the site (`/` and `/fr/`): if a page is ever added, add its address to `sitemap.xml`. The "page not found" page (`404.html`) keeps its own `noindex` line on purpose.
 
 ## The lab mark
 The four-cell mark beside the lab name is drawn inside `index.html` and `fr/index.html` (the `<svg>` in the header) and again in `favicon.svg`. All three must hold the same drawing.
+
+## Captions of the research images
+Each of the three research cards has a `<figcaption>` line just under its image: the tumour type and the method. Change it whenever the image changes, in both languages.
