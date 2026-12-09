@@ -12,6 +12,11 @@ In the NEWS section, copy one whole line that starts with `<li>` and paste it as
 In the PEOPLE section, copy one block from `<details class="person">` to its closing `</details>`, paste it after the last person, and change the name, the role and the list of papers. To use a photo instead of the coloured circle, put a square image in `assets/img/` and replace the whole `<span class="avatar" ...>...</span>` with:
 `<img class="avatar avatar--photo" src="assets/img/NAME.webp" width="88" height="88" alt="Portrait of NAME">`
 
+A person with no papers yet is a shorter block, `<div class="person person--static">` to its closing `</div>`: copy one of those instead and change the name, the role and the colour. When that person publishes, replace the block with a `<details class="person">` block.
+
+## Alumni
+Former members are in the ALUMNI block at the end of the PEOPLE section. It stays closed until a visitor presses the "Alumni" button. To move someone there, cut their whole block from the list above and paste it inside the alumni list, then change the role to the degree obtained.
+
 ## Add a paper to a person's list
 In the PEOPLE section, find the person's block, copy one `<li>` line to the top of the list and change the link, title, journal and year.
 
@@ -28,7 +33,10 @@ In the SUPPORT section, copy one `<li>` line in the list and change the name.
 Put the new file in `assets/img/` or `assets/video/` under the same name as the one it replaces. Keep images under about 400 kB and videos under about 6 MB. Write the `alt` text to say what the picture shows.
 
 ## After changing `css/site.css` or `js/site.js`
-In `index.html` and `fr/index.html`, raise the number in `site.css?v=10` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
+In `index.html` and `fr/index.html`, raise the number in `site.css?v=11` and `site.js?v=10` by one. Browsers keep old copies of these two files for a while; the new number makes them fetch the new ones.
 
 ## Launched on 7 December 2026
 The line that kept search engines away (`noindex`) was removed from `index.html` and `fr/index.html`, and `sitemap.xml` and `robots.txt` were added. Both list the two addresses of the site (`/` and `/fr/`): if a page is ever added, add its address to `sitemap.xml`. The "page not found" page (`404.html`) keeps its own `noindex` line on purpose.
+
+## The lab mark
+The four-cell mark beside the lab name is drawn inside `index.html` and `fr/index.html` (the `<svg>` in the header) and again in `favicon.svg`. All three must hold the same drawing.
